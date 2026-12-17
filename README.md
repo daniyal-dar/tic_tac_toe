@@ -54,7 +54,7 @@ The game is designed for simplicity and ease of use. You only need one thing:
 
 ## 🎬 Video Preview
 
-*(Replace this placeholder with an actual GIF or video link of your game in action)*
+*(coming soon...)*
 
 ![Gameplay Preview](link-to-your-gif-or-video-preview.gif)
 
