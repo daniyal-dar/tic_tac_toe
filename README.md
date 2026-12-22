@@ -52,11 +52,9 @@ The game is designed for simplicity and ease of use. You only need one thing:
 
 - **Mouse Left Click**: Click on any empty square on the 3x3 grid to place your mark (either 'X' or 'O').
 
-## 🎬 Video Preview
+## 🎬  Preview
 
-*(coming soon...)*
-
-![Gameplay Preview](link-to-your-gif-or-video-preview.gif)
+![tic_tac_toe game](./preview.png)
 
 ## 🤝 Contribution & Feedback
 
