@@ -62,7 +62,7 @@ The game is designed for simplicity and ease of use. You only need one thing:
 
 We believe great projects are built by communities. Your input is valuable!
 
-- **Found a bug?** Please open an issue on the [GitHub repository](https://github.com/daniyal-dar/tic_tac_toe).
+- **Found a bug?** Please open an issue on the [Issues tab](../../issues).
 - **Have a suggestion?** We'd love to hear it! Feel free to open a feature request or even submit a pull request with your improvements.
 - **Just want to say hi?** Connect with the developer, [daniyal-dar](https://www.linkedin.com/in/daniyaldar/), on Linkedin.
 
